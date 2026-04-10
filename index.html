@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Management System</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+body{
+font-family: Arial;
+margin:40px;
+}
+
+input{
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:8px 15px;
+margin:5px;
+cursor:pointer;
+}
+
+table{
+border-collapse:collapse;
+width:100%;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid black;
+padding:10px;
+text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Employee Management System</h2>
+
+<h3>Add / Update Employee</h3>
+
+<input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="department" placeholder="Department">
+<input type="number" id="salary" placeholder="Salary">
+
+<br>
+
+<button onclick="addEmployee()">Add Employee</button>
+<button onclick="updateEmployee()">Update Employee</button>
+
+<h3>Employee List</h3>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Department</th>
+<th>Salary</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="employeeTable">
+</tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
